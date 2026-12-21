@@ -7,7 +7,6 @@ metadata:
     purpose: helm-demo
 spec:
   type: {{ .values.service.type}}
-  clusterIP: None
   selector:
     app: nginx
     purpose: helm-demo
