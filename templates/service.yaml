@@ -6,7 +6,7 @@ metadata:
     app: nginx
     purpose: helm-demo
 spec:
-  type: {{ .values.service.type}}
+  type: {{ .values.service.type }}
   selector:
     app: nginx
     purpose: helm-demo
